@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Michel Gomez — Technicien Réseaux & futur Pentester. Portfolio IT & Cybersécurité." />
+  <title>Michel Gomez — Network & Security</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ NAVBAR ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <div class="nav-logo">MG<span>.</span></div>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#experience">Expérience</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="hero">
+    <div class="site-wrapper">
+      <div class="hero-inner">
+
+        <div class="hero-text">
+          <div class="hero-badge">Disponible pour opportunités</div>
+
+          <h1 class="hero-name">
+            Michel<br />
+            <span class="line2">Gomez</span>
+          </h1>
+
+          <p class="hero-title">
+            Infrastructure Réseaux&nbsp;&nbsp;/&nbsp;&nbsp;Cybersécurité Offensive
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> Prendre contact
+            </a>
+            <a href="#experience" class="btn btn-ghost">
+              <i class="fas fa-chevron-down"></i> Voir le parcours
+            </a>
+          </div>
+        </div>
+
+        <!-- Terminal block -->
+        <div class="hero-terminal">
+          <div class="terminal-bar">
+            <span class="terminal-dot red"></span>
+            <span class="terminal-dot amber"></span>
+            <span class="terminal-dot green"></span>
+            <span class="terminal-title">bash — recon.sh</span>
+          </div>
+          <div class="terminal-body">
+            <pre id="terminal-output"></pre>
+            <span class="cursor"></span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ░░ ABOUT ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="about" class="section">
+    <div class="site-wrapper">
+
+      <div class="fade-up">
+        <p class="section-label">01 &mdash; Profil</p>
+        <h2 class="section-title">Qui suis-je&nbsp;?</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text fade-up">
+          <p>
+            Professionnel IT avec une solide expérience en <strong>infrastructure réseaux</strong> et support terrain, forgée notamment à la Mairie de Marseille et dans des environnements commerciaux critiques.
+          </p>
+          <p>
+            Je maîtrise la configuration de matériel réseau, la gestion des accès et la résolution d'incidents en production. Mon lab personnel tourne sur <strong>Proxmox VE</strong> avec des VMs Debian, des conteneurs LXC et des services web sécurisés.
+          </p>
+          <p>
+            Mon cap : évoluer vers la <strong>sécurité offensive</strong>. Je m'entraîne activement sur TryHackMe, j'analyse des trames réseau et j'étudie les techniques d'exploitation — pour bientôt passer côté Red Team.
+          </p>
+          <a href="mailto:michel.gomez13@laposte.net" class="btn btn-ghost" style="margin-top: 8px;">
+            <i class="fas fa-file-lines"></i> Demander le CV
+          </a>
+        </div>
+
+        <div class="stat-grid stagger">
+          <div class="stat-card">
+            <div class="stat-number">5+</div>
+            <div class="stat-label">Ans d'expérience IT</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">2</div>
+            <div class="stat-label">Environnements clés</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">∞</div>
+            <div class="stat-label">Labs Proxmox actifs</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">CTF</div>
+            <div class="stat-label">TryHackMe en cours</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ░░ EXPERIENCE ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="experience" class="section">
+    <div class="site-wrapper">
+
+      <div class="fade-up">
+        <p class="section-label">02 &mdash; Parcours</p>
+        <h2 class="section-title">Expérience Professionnelle</h2>
+      </div>
+
+      <div class="exp-list fade-up">
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div class="exp-icon"><i class="fas fa-building-columns"></i></div>
+            <div class="exp-meta">
+              <h3>Technicien Réseaux</h3>
+              <span class="org">Mairie de Marseille &nbsp;·&nbsp; Infrastructure IT</span>
+            </div>
+            <div class="exp-toggle"><i class="fas fa-plus"></i></div>
+          </div>
+          <div class="exp-body">
+            <ul>
+              <li>Configuration et installation de switches managés — VLAN, brassage, trunking.</li>
+              <li>Sécurisation des accès physiques : déploiement et maintenance des systèmes de badgeuses.</li>
+              <li>Support IT niveau 2 sur l'infrastructure interne : ticketing, diagnostic réseau, escalade.</li>
+              <li>Intervention sur les équipements critiques en environnement institutionnel.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <div class="exp-icon"><i class="fas fa-route"></i></div>
+            <div class="exp-meta">
+              <h3>Technicien IT Itinérant</h3>
+              <span class="org">Iris Informatique &nbsp;·&nbsp; Déploiement & Maintenance</span>
+            </div>
+            <div class="exp-toggle"><i class="fas fa-plus"></i></div>
+          </div>
+          <div class="exp-body">
+            <ul>
+              <li>Déploiement de systèmes POS multi-sites : Action, Burger King, Quick.</li>
+              <li>Résolution de pannes matérielles et logicielles complexes sous contrainte de temps.</li>
+              <li>Interventions critiques en environnement commercial — zéro tolérance au downtime.</li>
+              <li>Coordination avec les équipes terrain et remontée de rapports d'intervention.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ░░ SKILLS ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="skills" class="section">
+    <div class="site-wrapper">
+
+      <div class="fade-up">
+        <p class="section-label">03 &mdash; Arsenal</p>
+        <h2 class="section-title">Compétences Techniques</h2>
+      </div>
+
+      <div class="skills-grid stagger">
+
+        <div class="skill-card">
+          <div class="skill-card-icon"><i class="fas fa-network-wired"></i></div>
+          <h3>Réseaux & Infrastructure</h3>
+          <div class="tags">
+            <span class="tag highlight">VLAN</span>
+            <span class="tag highlight">Switching</span>
+            <span class="tag">TCP/IP</span>
+            <span class="tag">DNS / DHCP</span>
+            <span class="tag">Brassage</span>
+            <span class="tag">Trunking</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-icon"><i class="fas fa-skull-crossbones"></i></div>
+          <h3>Cybersécurité Offensive</h3>
+          <div class="tags">
+            <span class="tag highlight">Nmap</span>
+            <span class="tag highlight">Wireshark</span>
+            <span class="tag">Metasploit</span>
+            <span class="tag">Exploitation</span>
+            <span class="tag">TryHackMe</span>
+            <span class="tag">OSINT</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-icon"><i class="fas fa-server"></i></div>
+          <h3>Systèmes & Virtualisation</h3>
+          <div class="tags">
+            <span class="tag highlight">Proxmox VE</span>
+            <span class="tag highlight">Debian Linux</span>
+            <span class="tag">LXC</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">Bash</span>
+            <span class="tag">SSH</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+          <h3>Support & Déploiement</h3>
+          <div class="tags">
+            <span class="tag">Niveau 2</span>
+            <span class="tag">POS / Retail</span>
+            <span class="tag">Ticketing</span>
+            <span class="tag">Diagnostic</span>
+            <span class="tag">Hardware</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-icon"><i class="fas fa-lock"></i></div>
+          <h3>Sécurité Physique & Accès</h3>
+          <div class="tags">
+            <span class="tag">Badgeuses</span>
+            <span class="tag">Contrôle d'accès</span>
+            <span class="tag">Audit terrain</span>
+            <span class="tag">Câblage sécurisé</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Formation continue</h3>
+          <div class="tags">
+            <span class="tag highlight">TryHackMe</span>
+            <span class="tag">CTF</span>
+            <span class="tag">Veille CVE</span>
+            <span class="tag">OWASP Top 10</span>
+            <span class="tag">Write-ups</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ░░ PROJECTS ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="projects" class="section">
+    <div class="site-wrapper">
+
+      <div class="fade-up">
+        <p class="section-label">04 &mdash; Lab</p>
+        <h2 class="section-title">Projets Personnels</h2>
+      </div>
+
+      <div class="projects-grid stagger">
+
+        <div class="proj-card">
+          <span class="proj-type">Virtualisation</span>
+          <h3>Homelab Proxmox</h3>
+          <p>Infrastructure personnelle complète sous Proxmox VE. Hébergement de VMs Debian, conteneurs LXC, réseau segmenté par VLAN et reverse proxy Nginx sécurisé.</p>
+          <div class="tags">
+            <span class="tag highlight">Proxmox</span>
+            <span class="tag">LXC</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">VLAN</span>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <span class="proj-type">Offensive Security</span>
+          <h3>TryHackMe Recon</h3>
+          <p>Entraînement continu aux techniques de reconnaissance, d'exploitation et de post-exploitation. Focus sur les paths Network et Jr Penetration Tester.</p>
+          <div class="tags">
+            <span class="tag highlight">Nmap</span>
+            <span class="tag highlight">Metasploit</span>
+            <span class="tag">Privilege Escalation</span>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <span class="proj-type">Analyse Réseau</span>
+          <h3>Traffic Analysis Lab</h3>
+          <p>Capture et analyse de trames réseau avec Wireshark pour détecter des anomalies, comprendre les protocoles et identifier des comportements suspects.</p>
+          <div class="tags">
+            <span class="tag highlight">Wireshark</span>
+            <span class="tag">TCP/UDP</span>
+            <span class="tag">ARP</span>
+            <span class="tag">PCAP</span>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <span class="proj-type">Durcissement</span>
+          <h3>Serveur Linux Hardened</h3>
+          <p>Déploiement et durcissement d'un serveur Debian exposé : fail2ban, UFW, SSH key-only, audit logs, et surveillance des services avec systemd.</p>
+          <div class="tags">
+            <span class="tag highlight">Debian</span>
+            <span class="tag">fail2ban</span>
+            <span class="tag">UFW</span>
+            <span class="tag">SSH</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ░░ CONTACT ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section id="contact" class="section">
+    <div class="site-wrapper">
+
+      <div class="fade-up">
+        <p class="section-label">05 &mdash; Connexion</p>
+        <h2 class="section-title" style="margin-bottom:40px;">Établir le contact</h2>
+      </div>
+
+      <div class="contact-box fade-up">
+        <h2>Prêt à collaborer.</h2>
+        <p>Ouvert aux discussions sur des missions en infrastructure, des CTF, de la sécurité offensive ou des opportunités Red Team. La connexion est chiffrée, le canal est ouvert.</p>
+
+        <a href="mailto:michel.gomez13@laposte.net" class="contact-email">
+          <i class="fas fa-at"></i>
+          michel.gomez13@laposte.net
+        </a>
+
+        <div class="contact-links">
+          <a href="https://tryhackme.com" target="_blank" rel="noopener" class="btn btn-ghost">
+            <i class="fas fa-crosshairs"></i> TryHackMe
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn btn-ghost">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-ghost">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <footer>
+    <p>
+      Conçu &amp; développé par <span class="acid">Michel Gomez</span>
+      &nbsp;·&nbsp; 2026
+      &nbsp;·&nbsp; <span class="mono" style="color:var(--muted)">sys.exit(0)</span>
+    </p>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
